@@ -1,0 +1,37 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Datos generados
+*.csv
+*.json
+portfolio_summary_*.csv
+data_summary.csv
+price_chart.html
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+# Logs
+*.log
+
+# Secrets / API keys (nunca subir)
+.env
+secrets.py
+api_keys.py
+
+# OS
+.DS_Store
+Thumbs.db
