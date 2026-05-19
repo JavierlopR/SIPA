@@ -1,6 +1,6 @@
 # 📊 SIPA — Portfolio Tracker & Experimento de Análisis Técnico
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TU_USUARIO/sipa/blob/main/SIPA_Portfolio_Tracker.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JavierlopR/sipa/blob/main/SIPA_Portfolio_Tracker.ipynb)
 
 Un proyecto de aprendizaje sobre finanzas personales y los **límites del análisis técnico**.
 
@@ -31,7 +31,7 @@ Esto no significa que el proyecto sea un fracaso — **aprendimos exactamente po
 
 ### Opción 2: Jupyter local
 ```bash
-git clone https://github.com/TU_USUARIO/sipa.git
+git clone https://github.com/JavierlopR/sipa.git
 cd sipa
 pip install -r requirements.txt
 jupyter notebook SIPA_Portfolio_Tracker.ipynb
@@ -39,7 +39,7 @@ jupyter notebook SIPA_Portfolio_Tracker.ipynb
 
 ### Opción 3: Dashboard interactivo
 ```bash
-git clone https://github.com/TU_USUARIO/sipa.git
+git clone https://github.com/JavierlopR/sipa.git
 cd sipa
 pip install -r requirements.txt
 python run_dashboard.py
